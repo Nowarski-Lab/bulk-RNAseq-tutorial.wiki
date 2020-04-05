@@ -55,7 +55,7 @@ done
 
 ***Better alternative:*** Use a snakemake file to create a workflow, and first step is fastqc step:
 
-First edit your config file using `~/.config/snakemake/slurm/config.yaml`. Number of jobs should equal to number of samples you have. Copy and paste the following:
+First edit your config file using `nano ~/.config/snakemake/slurm/config.yaml`. Number of jobs should equal to number of samples you have. Copy and paste the following:
 
 ```
 jobs: 4
@@ -64,7 +64,7 @@ default-resources: [cpus_long=0, mem_mb_long=0,time_min=60, cpus=1, mem_mb=2000]
 resources: [cpus_long=30, mem_mb_long=5000]
 ```
 
-Then create a snakefile in your "batch_jobs" folder:
+Then create a snakefile in your "batch_jobs" folder. Use `nano job1_fastqc.snakefile`. Then, copy and paste the following into it:
 ```
 import pandas as pd
 samples = pd.read_csv('../input/mouse_sample_list.csv') # A list of 4 samples
