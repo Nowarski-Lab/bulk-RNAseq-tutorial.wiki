@@ -17,10 +17,7 @@ Make a .csv file with column A containing your sample names. Each row contains 1
 
 **Old alternative:** _Not necessary to do this, but good for learning purposes_ 
 
-Run FastQC by 1) creating a job file in the "batch_files" folder.
-```
-nano job1_fastqc.sh
-```
+Run FastQC by creating a job file in the "batch_files" folder using `nano job1_fastqc.sh`.
 Copy and paste following into your new file
 ```
 #!/bin/bash
