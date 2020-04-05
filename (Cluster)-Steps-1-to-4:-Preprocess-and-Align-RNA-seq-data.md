@@ -20,7 +20,7 @@ conda install -c bioconda fastqc --yes
 
 Run FastQC by creating a job file in the "batch_files" folder and executing it.
 ```
-nano job_fastqc.sh
+nano job1_fastqc.sh
 ```
 copy and paste following into your new file
 ```
