@@ -15,15 +15,15 @@ wget -P input/ ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR137/004/SRR1374924/SRR13749
 Install fastqc 
 ```
 conda install -c bioconda fastqc --yes
-'''
+```
 
 
 Run FastQC by creating a job file in the "batch_files" folder and executing it.
-'''
+```
 nano job_fastqc.sh
-'''
+```
 copy and paste following into your new file
-'''
+```
 #!/bin/bash
 #SBATCH -c 1                               # Request one core
 #SBATCH -N 1                               # Request one node (if you request more than one core with -c, also using
@@ -46,4 +46,4 @@ for i in ../input/*.fastq.gz
 do
         fastqc -o ../results/1_initial_qc/ $i
 done
-'''
+```
