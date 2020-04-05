@@ -13,7 +13,7 @@ wget -P input/ ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR137/004/SRR1374924/SRR13749
 
 Make a .csv file with column A containing your sample names. Each row contains 1 sample name. Upload it to the input folder. If using MobaXterm, use the "upload" button on the top of your file explorer. You should get a Duo notification to approve the file transfer.
 
-**Step 3: Analyzing Sequence quality with FastQC**
+**Step 3a: Analyzing Sequence quality with FastQC**
 
 **Old alternative:** _Not necessary to do this, but good for learning purposes_ 
 
@@ -78,3 +78,10 @@ rule FastQC:
 ```
 Execute using `snakemake -s job1_fastqc.snakefile --profile slurm --jobs 4`
 
+**Step 3b: Analyzing Sequence quality with Trim-Galore**
+
+Run Trim-Galore by creating a job file in the "batch_files" folder using `nano job1_trimGalore.snakefile`.
+Copy and paste following into your new file:
+
+```
+```
