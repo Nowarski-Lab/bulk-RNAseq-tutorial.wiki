@@ -11,6 +11,7 @@ wget -P input/ ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR137/004/SRR1374924/SRR13749
 ```
 
 **Step 2: Analysing Sequence quality with FastQC**
+
 Install fastqc and run it on input files
 ```
 conda install -c bioconda fastqc --yes
