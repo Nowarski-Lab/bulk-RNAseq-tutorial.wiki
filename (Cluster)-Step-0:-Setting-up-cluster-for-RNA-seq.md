@@ -20,7 +20,7 @@ conda config --add channels bioconda
 conda install -c bioconda snakemake
 # Make a slurm profile in your config directory called `config.yaml`
 mkdir -p ~/.config/snakemake/slurm
-nano ~/.config/snakemake/slurm/config.yaml
+nano ~/.config/snakemake/slurm/config.yaml # This opens the nano text editor to edit your `config.yaml` file
 ```
 Copy and paste the following into your `config.yaml` file
 ```
