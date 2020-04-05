@@ -18,11 +18,17 @@ conda config --add channels bioconda
 
 # Install snakemake to perform parallelized operations.
 conda install -c bioconda snakemake
-# Make a slurm profile in your config directory
+# Make a slurm profile in your config directory called `config.yaml`
 mkdir -p ~/.config/snakemake/slurm
-
-
+nano ~/.config/snakemake/slurm/config.yaml
 ```
+Copy and paste the following into your `config.yaml` file
+```
+jobs: 10
+cluster: sbatch
+use-conda: true
+```
+
 Install git and configure RNASeq directory
 ```
 # Install git (if needed)
