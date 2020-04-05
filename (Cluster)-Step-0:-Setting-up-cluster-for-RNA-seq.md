@@ -17,7 +17,9 @@ conda config --add channels r
 conda config --add channels bioconda
 
 # Install packages
-conda install -c bioconda fastqc --yes #Install fastqc 
+conda install -c bioconda fastqc --yes #Install fastqc
+conda install -c bioconda trim-galore --yes
+
 
 
 # Install snakemake to perform parallelized operations.
