@@ -24,7 +24,6 @@ conda install -c bioconda star --yes # Install biostar for genome alignment
 conda install -c bioconda subread --yes #Install subread to do featureCounts
 conda install -c bioconda multiqc --yes #Install multiQC to visualize all QC data
 
-
 # Install snakemake to perform parallelized operations.
 conda install -c bioconda snakemake
 # Make a slurm profile in your config directory called `config.yaml`
