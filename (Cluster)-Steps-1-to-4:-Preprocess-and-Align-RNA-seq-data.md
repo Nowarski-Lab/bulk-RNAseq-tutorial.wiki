@@ -12,19 +12,39 @@ wget -P input/ ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR137/004/SRR1374924/SRR13749
 
 **Step 2: Analysing Sequence quality with FastQC**
 
-Install fastqc and run it on input files
+Install fastqc 
 ```
 conda install -c bioconda fastqc --yes
+'''
+Run fastqc on input files
+'''
+
+Run FastQC by creating a job file in the "batch_files" folder and executing it.
+'''
+nano job_fastqc.sh
+'''
+copy and paste following into your new file
+'''
+#!/bin/bash
+#SBATCH -c 1                               # Request one core
+#SBATCH -N 1                               # Request one node (if you request more than one core with -c, also using
+                                           # -N 1 means all cores will be on the same node)
+#SBATCH -t 0-01:00                         # Runtime in D-HH:MM format
+#SBATCH -p short                           # Partition to run in
+#SBATCH --mem=5G                          # Memory total in MB (for all cores)
+#SBATCH -o hostname_%j.out                 # File to which STDOUT will be written, including job ID
+#SBATCH -e hostname_%j.err                 # File to which STDERR will be written, including job ID
+#SBATCH --mail-type=FAIL                    # Type of email notification- BEGIN,END,FAIL,ALL
+#SBATCH --mail-user=misraadi@mit.edu   # Email to which notifications will be sent
+
 
 # Run FastQC
-fastqc \
--o results/1_initial_qc/ \
---noextract \
-input/sample.fastq
+module purge
 
-# so for the example samples, it'll look like:
-fastqc -o results/1_initial_qc/ --noextract input/SRR1374921.fastq
-fastqc -o results/1_initial_qc/ --noextract input/SRR1374922.fastq
-fastqc -o results/1_initial_qc/ --noextract input/SRR1374923.fastq
-fastqc -o results/1_initial_qc/ --noextract input/SRR1374924.fastq
-```
+module load fastqc
+
+for i in ../input/*.fastq.gz
+do
+        fastqc -o ../results/1_initial_qc/ $i
+done
+'''
