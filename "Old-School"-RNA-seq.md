@@ -6,7 +6,10 @@ Install the following: limma, edgeR, gplots, org.Mm.eg.db, EDASeq, RColorBrewer,
 using
 
 `> biocLite("limma")`
+
 `> biocLite("edgeR")`
+
 `…`
+
 `> biocLite("RColorBrewer")`
 
