@@ -28,6 +28,7 @@ Copy and paste the following into your `config.yaml` file
 jobs: 10
 cluster: sbatch
 use-conda: true
+# Save and exit out of editor
 ```
 
 Install git and configure RNASeq directory
