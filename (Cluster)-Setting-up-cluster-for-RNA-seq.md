@@ -1,7 +1,7 @@
 Adapted from: https://github.com/twbattaglia/RNAseq-workflow
 
 Set up Miniconda (python):
-
+> 
 `# Download the Miniconda3 installer to your home directory (Only for macOS)`
 
 `wget https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh -O ~/miniconda.sh`
@@ -31,7 +31,7 @@ Set up Miniconda (python):
 `conda config --add channels r`
 
 `conda config --add channels bioconda`
-
+> 
 Set up folder structure and github:
 
 `# Install git (if needed)`
