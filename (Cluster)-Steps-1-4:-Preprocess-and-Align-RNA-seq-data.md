@@ -1,4 +1,4 @@
-Step 1: Import RNA-seq data into input folder.
+***Step 1: Import RNA-seq data into input folder***
 
 Whatever .fastq.gz files you have, put them in your input folder. The following is example/sample data:
 ```
