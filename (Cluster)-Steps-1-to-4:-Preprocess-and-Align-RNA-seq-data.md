@@ -18,11 +18,11 @@ conda install -c bioconda fastqc --yes
 ```
 
 
-Run FastQC by creating a job file in the "batch_files" folder and executing it.
+Run FastQC by 1) creating a job file in the "batch_files" folder.
 ```
 nano job1_fastqc.sh
 ```
-copy and paste following into your new file
+2) copy and paste following into your new file
 ```
 #!/bin/bash
 #SBATCH -c 1                               # Request one core
