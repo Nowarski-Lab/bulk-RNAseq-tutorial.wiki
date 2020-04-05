@@ -11,7 +11,7 @@ wget -P input/ ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR137/004/SRR1374924/SRR13749
 ```
 **Step 2: Make and upload CSV file with sample names into input folder**
 
-Make a .csv file with column A containing your sample names. Each row contains 1 sample name. Upload it to the input folder.
+Make a .csv file with column A containing your sample names. Each row contains 1 sample name. Upload it to the input folder. If using MobaXterm, use the "upload" button on the top of your file explorer. You should get a Duo notification to approve the file transfer.
 
 **Step 3: Analyzing Sequence quality with FastQC**
 
