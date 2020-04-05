@@ -16,8 +16,7 @@ Install fastqc
 ```
 conda install -c bioconda fastqc --yes
 '''
-Run fastqc on input files
-'''
+
 
 Run FastQC by creating a job file in the "batch_files" folder and executing it.
 '''
