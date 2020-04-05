@@ -21,9 +21,8 @@ fastqc \
 -o results/1_initial_qc/ \
 --noextract \
 input/sample.fastq
-```
+
 # so for the example samples, it'll look like:
-```
 fastqc -o results/1_initial_qc/ --noextract input/SRR1374921.fastq
 fastqc -o results/1_initial_qc/ --noextract input/SRR1374922.fastq
 fastqc -o results/1_initial_qc/ --noextract input/SRR1374923.fastq
