@@ -27,7 +27,7 @@ Run FastQC by 1) creating a job file in the "batch_files" folder.
 ```
 nano job1_fastqc.sh
 ```
-2) copy and paste following into your new file
+Copy and paste following into your new file
 ```
 #!/bin/bash
 #SBATCH -c 1                               # Request one core
