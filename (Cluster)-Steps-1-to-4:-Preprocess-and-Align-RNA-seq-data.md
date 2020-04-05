@@ -52,3 +52,6 @@ do
         fastqc -o ../results/1_initial_qc/ $i
 done
 ```
+
+***Better alternative:*** Use a snakemake file to create a workflow, and first step is fastqc step:
+
