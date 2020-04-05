@@ -15,6 +15,9 @@ conda config --add channels conda-forge
 conda config --add channels defaults
 conda config --add channels r
 conda config --add channels bioconda
+# Install snakemake to perform parallelized operations.
+conda install -c conda-forge -c bioconda snakemake
+
 ```
 Install git and configure RNASeq directory
 ```
