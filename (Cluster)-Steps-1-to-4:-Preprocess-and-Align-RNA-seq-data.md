@@ -55,3 +55,35 @@ done
 
 ***Better alternative:*** Use a snakemake file to create a workflow, and first step is fastqc step:
 
+First edit your config file. Number of jobs should equal to number of samples you have.
+
+```
+jobs: 4
+cluster: "sbatch -p {params.partition} -t {resources.time_min} --mem={resources.mem_mb} -c {resources.cpus} -o hostname_%j.ou$
+default-resources: [cpus_long=0, mem_mb_long=0,time_min=60, cpus=1, mem_mb=2000]
+resources: [cpus_long=30, mem_mb_long=5000]
+```
+
+Then create a snakefile in your "batch_jobs" folder:
+```
+import pandas as pd
+samples = pd.read_csv('../input/mouse_sample_list.csv') # A list of 4 samples
+samples = [samples.iloc[x,0] for x in range(samples.shape[0])]
+print(samples)
+
+rule all:
+    input: expand("../results/1_initial_qc/{sample}_fastqc.{ext}", sample = samples, ext =['zip','html'])
+
+rule FastQC:
+    input: "../input/{samples}.fastq.gz"
+    output: "../results/1_initial_qc/{samples}_fastqc.zip", "../results/1_initial_qc/{samples}_fastqc.html"
+    params: partition = 'short'
+    shell:
+     """
+     module purge
+     module load fastqc
+     fastqc -o ../results/1_initial_qc/ {input}
+     """
+```
+
+
