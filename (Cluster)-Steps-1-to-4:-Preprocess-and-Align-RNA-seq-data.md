@@ -15,12 +15,6 @@ Make a .csv file with column A containing your sample names. Each row contains 1
 
 **Step 3: Analyzing Sequence quality with FastQC**
 
-Install fastqc 
-```
-conda install -c bioconda fastqc --yes
-```
-
-
 **Old alternative:** _Not necessary to do this, but good for learning purposes_ 
 
 Run FastQC by 1) creating a job file in the "batch_files" folder.
