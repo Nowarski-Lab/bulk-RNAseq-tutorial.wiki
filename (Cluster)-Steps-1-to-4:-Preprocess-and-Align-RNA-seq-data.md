@@ -76,5 +76,5 @@ rule FastQC:
      fastqc -o ../results/1_initial_qc/ {input}
      """
 ```
-
+Execute using `snakemake -s job1_fastqc.snakefile --profile slurm --jobs 4`
 
