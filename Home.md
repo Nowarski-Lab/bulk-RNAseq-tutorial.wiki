@@ -1,0 +1,1 @@
+Welcome to the bulk-RNAseq-tutorial wiki! Here you will find different components of the RNA-seq workflow and how to go through it all
