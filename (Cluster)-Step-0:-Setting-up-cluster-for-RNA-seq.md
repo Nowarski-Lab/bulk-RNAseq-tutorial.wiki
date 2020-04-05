@@ -21,8 +21,8 @@ conda install -c bioconda fastqc --yes #Install fastqc for QC
 conda install -c bioconda trim-galore --yes #Install trim-galore for trimming+QC
 conda install -c bioconda sortmerna --yes #Install sortmerna to remove rRNA computationally
 conda install -c bioconda star --yes # Install biostar for genome alignment
-
-
+conda install -c bioconda subread --yes #Install subread to do featureCounts
+conda install -c bioconda multiqc --yes #Install multiQC to visualize all QC data
 
 
 # Install snakemake to perform parallelized operations.
