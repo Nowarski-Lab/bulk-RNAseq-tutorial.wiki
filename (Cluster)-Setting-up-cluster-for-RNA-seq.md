@@ -11,3 +11,12 @@ echo 'PATH="$HOME/miniconda/bin:$PATH' >> ~/.bash_profile
 # Source system file to activate miniconda
 source ~/.bash_profile
 ```
+Install git and configure RNASeq directory
+```
+# Install git (if needed)
+conda install -c anaconda git wget --yes
+# Clone this repository with folder structure into the current working folder
+git clone https://github.com/twbattaglia/RNAseq-workflow new_workflow
+# Change directory into the new folder
+cd new_workflow
+```
