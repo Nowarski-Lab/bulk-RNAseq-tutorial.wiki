@@ -17,8 +17,11 @@ conda config --add channels r
 conda config --add channels bioconda
 
 # Install packages
-conda install -c bioconda fastqc --yes #Install fastqc
-conda install -c bioconda trim-galore --yes
+conda install -c bioconda fastqc --yes #Install fastqc for QC
+conda install -c bioconda trim-galore --yes #Install trim-galore for trimming+QC
+conda install -c bioconda sortmerna --yes #Install sortmerna to remove rRNA computationally
+conda install -c bioconda star --yes # Install biostar for genome alignment
+
 
 
 
