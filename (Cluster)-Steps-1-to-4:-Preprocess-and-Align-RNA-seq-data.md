@@ -55,7 +55,7 @@ done
 
 ***Better alternative:*** Use a snakemake file to create a workflow, and first step is fastqc step:
 
-First edit your config file. Number of jobs should equal to number of samples you have.
+First edit your config file using `~/.config/snakemake/slurm/config.yaml`. Number of jobs should equal to number of samples you have. Copy and paste the following:
 
 ```
 jobs: 4
