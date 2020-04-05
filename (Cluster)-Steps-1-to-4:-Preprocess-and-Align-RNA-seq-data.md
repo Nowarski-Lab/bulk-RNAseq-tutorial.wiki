@@ -21,7 +21,7 @@ conda install -c bioconda fastqc --yes
 ```
 
 
-Run FastQC by 1) creating a job file in the "batch_files" folder.
+*Old alternative: * Not necessary to do this, but good for learning purposes. Run FastQC by 1) creating a job file in the "batch_files" folder.
 ```
 nano job1_fastqc.sh
 ```
