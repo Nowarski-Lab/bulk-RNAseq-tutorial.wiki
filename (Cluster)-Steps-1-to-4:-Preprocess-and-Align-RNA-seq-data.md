@@ -9,9 +9,10 @@ wget -P input/ ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR137/002/SRR1374922/SRR13749
 wget -P input/ ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR137/003/SRR1374923/SRR1374923.fastq.gz
 wget -P input/ ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR137/004/SRR1374924/SRR1374924.fastq.gz
 ```
-Then, make a .csv file with column A containing your sample names. Each row contains 1 sample name. Upload it to the input folder.
+**Step 2: Make and upload CSV file with sample names into input folder**
+Make a .csv file with column A containing your sample names. Each row contains 1 sample name. Upload it to the input folder.
 
-**Step 2: Analysing Sequence quality with FastQC**
+**Step 3: Analyzing Sequence quality with FastQC**
 
 Install fastqc 
 ```
