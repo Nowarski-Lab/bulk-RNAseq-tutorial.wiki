@@ -7,7 +7,7 @@ wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/
 # Run the miniconda installation
 bash miniconda.sh -b -f -p ~/miniconda
 # Add miniconda to the system path
-echo 'PATH="$HOME/miniconda/bin:$PATH' >> ~/.bash_profile
+echo 'PATH=$HOME/miniconda/bin:$PATH' >> ~/.bash_profile
 # Source system file to activate miniconda
 source ~/.bash_profile
 ```
@@ -20,3 +20,13 @@ git clone https://github.com/twbattaglia/RNAseq-workflow RNASeq_tutorial_1
 # Change directory into the new folder
 cd RNASeq_tutorial_1
 ```
+Download Mouse genome into your genome folder
+```
+# Download genome fasta file into the genome/ folder
+wget -P genome/ ftp://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M24/GRCm38.p6.genome.fa.gz
+# Download annotation file into the annotation/ folder
+wget -P annotation/ ftp://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M24/gencode.vM24.annotation.gtf.gz
+
+# Decompress files for use with tools
+gunzip genome/GRCm38.p6.genome.fa.gz
+gunzip annotation/gencode.vM24.annotation.gtf.gz
