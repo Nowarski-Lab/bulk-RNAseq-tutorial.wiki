@@ -6,11 +6,5 @@ This is all done for my setup, which is Windows 10, R version 3.6.3
      1. Install bioconda: https://www.bioconductor.org/install/
      2. Install the following: **limma**, **edgeR**, **gplots**, **org.Mm.eg.db**, **EDASeq**, **RColorBrewer**, **GO.db**, **BiasedUrn**, **DESeq2**, **Glimma**, **Rsubread** using
      
-`> biocLite("limma")`
-
-`> biocLite("edgeR")`
-
-`…`
-
-`> biocLite("RColorBrewer")`
+`BiocManager::install(c('limma','edgeR','gplots','org.Mm.eg.db','EDASeq','RColorBrewer','GO.db','BiasedUrn','DESeq2','Glimma','Rsubread'))`
 
