@@ -39,6 +39,8 @@ conda install -c anaconda git wget --yes
 git clone https://github.com/twbattaglia/RNAseq-workflow RNASeq_tutorial_1
 # Change directory into the new folder
 cd RNASeq_tutorial_1
+# Make a directory to store your job batch files
+mkdir batch_files
 ```
 Download Mouse genome into your genome folder
 ```
