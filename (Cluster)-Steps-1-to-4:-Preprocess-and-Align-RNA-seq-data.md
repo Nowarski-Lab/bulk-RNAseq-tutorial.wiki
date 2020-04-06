@@ -107,7 +107,7 @@ rule FastQC:
 
 **Step 4: Remove rRNA computationally**
 
-Run SortMeRna. First we need to set it up, assuming you already installed the bioconda project from Step 0. Start off at the `~/RNAseq_tutorial_1/` directory. Then:
+Run SortMeRna. First we need to set it up. Start off at the `~/RNAseq_tutorial_1/` directory. Then:
 
 ```
 # Navigate to your "sortmerna_db" folder
