@@ -23,12 +23,6 @@ conda install -c bioconda star --yes # Install biostar for genome alignment
 conda install -c bioconda subread --yes #Install subread to do featureCounts
 conda install -c bioconda multiqc --yes #Install multiQC to visualize all QC data
 
-# Install sortmerna to remove rRNA computationally
-# download the installer into your home directory of your choice (substitute the release version as desired)
-mkdir sortmerna
-cd sortmerna
-wget https://github.com/biocore/sortmerna/releases/download/v4.0.0/sortmerna-4.0.0-Linux.sh
-
 # run the installation
 bash sortmerna-4.0.0-Linux.sh --skip-license
 export PATH=$HOME/sortmerna/bin:$PATH
