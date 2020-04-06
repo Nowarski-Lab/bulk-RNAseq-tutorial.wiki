@@ -104,3 +104,32 @@ rule FastQC:
      trim_galore --quality 20 --fastqc --length 25 -o ../results/2_trimmed_output/ {input}
      """
 ```
+
+**Step 4: Remove rRNA computationally**
+
+Run SortMeRna. First we need to set it up, assuming you already installed the bioconda project from Step 0. Start off at the `~/RNAseq_tutorial_1/` directory. Then:
+
+```
+# Download the sortmerna package (~2min) into sortmerna_db folder
+wget -P sortmerna_db https://github.com/biocore/sortmerna/archive/2.1b.zip
+
+# Decompress folder 
+unzip sortmerna_db/2.1b.zip -d sortmerna_db
+
+# Move the database into the correct folder
+mv sortmerna_db/sortmerna-2.1b/rRNA_databases/ sortmerna_db/
+
+# Remove unnecessary folders
+rm sortmerna_db/2.1b.zip
+
+# Save the location of all the databases into one folder
+sortmernaREF=sortmerna_db/rRNA_databases/silva-arc-16s-id95.fasta,sortmerna_db/index/silva-arc-16s-id95:\
+sortmerna_db/rRNA_databases/silva-arc-23s-id98.fasta,sortmerna_db/index/silva-arc-23s-id98:\
+sortmerna_db/rRNA_databases/silva-bac-16s-id90.fasta,sortmerna_db/index/silva-bac-16s-id95:\
+sortmerna_db/rRNA_databases/silva-bac-23s-id98.fasta,sortmerna_db/index/silva-bac-23s-id98:\
+sortmerna_db/rRNA_databases/silva-euk-18s-id95.fasta,sortmerna_db/index/silva-euk-18s-id95:\
+sortmerna_db/rRNA_databases/silva-euk-28s-id98.fasta,sortmerna_db/index/silva-euk-28s-id98
+```
+
+Change into the `sortmerna_db/sortmerna-2.1b/` directory. Run: `bash ./build.sh`. Then navigate back to `~/RNAseq_tutorial_1/`. Run `sortmerna_db/sortmerna-2.1b/indexdb_rna --ref $sortmernaaREF`
+
