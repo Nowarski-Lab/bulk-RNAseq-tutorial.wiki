@@ -23,13 +23,6 @@ conda install -c bioconda star --yes # Install biostar for genome alignment
 conda install -c bioconda subread --yes #Install subread to do featureCounts
 conda install -c bioconda multiqc --yes #Install multiQC to visualize all QC data
 
-# run the installation
-bash sortmerna-4.0.0-Linux.sh --skip-license
-export PATH=$HOME/sortmerna/bin:$PATH
-# test the installation
-sortmerna --version
-
-
 # Install snakemake to perform parallelized operations.
 conda install -c bioconda snakemake
 # Make a slurm profile in your config directory called `config.yaml`
