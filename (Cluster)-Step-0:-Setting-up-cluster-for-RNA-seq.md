@@ -19,10 +19,21 @@ conda config --add channels bioconda
 # Install packages
 conda install -c bioconda fastqc --yes #Install fastqc for QC
 conda install -c bioconda trim-galore --yes #Install trim-galore for trimming+QC
-conda install -c bioconda sortmerna --yes #Install sortmerna to remove rRNA computationally
 conda install -c bioconda star --yes # Install biostar for genome alignment
 conda install -c bioconda subread --yes #Install subread to do featureCounts
 conda install -c bioconda multiqc --yes #Install multiQC to visualize all QC data
+
+# Install sortmerna to remove rRNA computationally
+# download the installer into a directory of your choice (substitute the release version as desired)
+pwd
+  /home/biocodz
+wget https://github.com/biocore/sortmerna/releases/download/v4.0.0/sortmerna-4.0.0-Linux.sh
+
+# run the installation
+bash sortmerna-4.0.0-Linux.sh --skip-license
+
+# test the installation
+sortmerna --version
 
 # Install snakemake to perform parallelized operations.
 conda install -c bioconda snakemake
