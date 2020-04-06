@@ -84,4 +84,23 @@ Run Trim-Galore by creating a job file in the "batch_files" folder using `nano j
 Copy and paste following into your new file:
 
 ```
+import pandas as pd
+samples = pd.read_csv('../input/mouse_sample_list.csv') # A list of 4 samples
+samples = [samples.iloc[x,0] for x in range(samples.shape[0])]
+print(samples)
+
+rule all:
+    input: expand("../results/2_trimmed_output/{sample}_trimmed.fq.gz",sample=samples)
+
+rule FastQC:
+    input: "../input/{samples}.fastq.gz"
+    output: "../results/2_trimmed_output/{samples}_trimmed.fq.gz",
+        "../results/2_trimmed_output/{samples}_trimmed_fastqc.html",
+        "../results/2_trimmed_output/{samples}_trimmed_fastqc.zip",
+        "../results/2_trimmed_output/{samples}.fastq.gz_trimming_report.txt"
+    params: partition = 'short'
+    shell:
+     """
+     trim_galore --quality 20 --fastqc --length 25 -o ../results/2_trimmed_output/ {input}
+     """
 ```
