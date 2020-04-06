@@ -122,9 +122,19 @@ unzip sortmerna_db/2.1b.zip -d sortmerna_db
 # Remove unnecessary folders
 rm sortmerna_db/2.1b.zip
 
+# enter your new sortmerna directory with the scripts and databases inside
+cd sortmerna_db/sortmerna-2.1b/
+
+# build sortmerna package
+bash ./build.sh
+
 # Save the location of all the databases into one folder
-sortmernaREF=sortmerna_db/rRNA_databases/silva-arc-16s-id95.fasta,sortmerna_db/index/silva-arc-16s-id95:sortmerna_db/rRNA_databases/silva-arc-23s-id98.fasta,sortmerna_db/index/silva-arc-23s-id98:sortmerna_db/rRNA_databases/silva-bac-16s-id90.fasta,sortmerna_db/index/silva-bac-16s-id95:sortmerna_db/rRNA_databases/silva-bac-23s-id98.fasta,sortmerna_db/index/silva-bac-23s-id98:sortmerna_db/rRNA_databases/silva-euk-18s-id95.fasta,sortmerna_db/index/silva-euk-18s-id95:sortmerna_db/rRNA_databases/silva-euk-28s-id98.fasta,sortmerna_db/index/silva-euk-28s-id98
+sortmernaREF=./rRNA_databases/silva-arc-16s-id95.fasta,./index/silva-arc-16s-id95:./rRNA_databases/silva-arc-23s-id98.fasta,./index/silva-arc-23s-id98:./rRNA_databases/silva-bac-16s-id90.fasta,./index/silva-bac-16s-id95:./rRNA_databases/silva-bac-23s-id98.fasta,./index/silva-bac-23s-id98:./rRNA_databases/silva-euk-18s-id95.fasta,./index/silva-euk-18s-id95:./rRNA_databases/silva-euk-28s-id98.fasta,./index/silva-euk-28s-id98
+
+# begin indexing 
+./indexdb_rna --ref $sortmernaREF -v
+
 ```
 
-Change into the `sortmerna_db/sortmerna-2.1b/` directory. Run: `bash ./build.sh`. Then navigate back to `~/RNAseq_tutorial_1/`. Run `sortmerna_db/sortmerna-2.1b/indexdb_rna --ref $sortmernaaREF`
+
 
